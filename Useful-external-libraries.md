@@ -2,12 +2,20 @@
 * [Simptip](https://github.com/arashmanteghi/simptip/) - simple tooltips
 * [Sunglass](https://github.com/devatrox/Sunglass) mixin library
 * [Bourbon](http://bourbon.io/)  mixin library
+* [SassyLists - Index](http://sassylists.com/)
+* [Scut](http://davidtheclark.github.io/scut/) — a collection of Sass utilities to ease and improve our implementations of common style-code patterns.
+* [Sass Style Guide | CSS-Tricks](http://css-tricks.com/sass-style-guide/)
+* [Typeplate » A typographic starter kit encouraging great type on the Web](http://typeplate.com/)
+* [lolmaus/breakpoint-slicer](https://github.com/lolmaus/breakpoint-slicer)
+* [Bookcasey — Harsh Compass Extension](http://www.bookcasey.com/harsh/)
+* [Sassmeister](http://sassmeister.com/about)
 
 ### Grids
 * [Bourbon Neat](http://neat.bourbon.io/)
 * [Susy: Responsive grids for Compass](http://susy.oddbird.net/)
-* 
+* [Singularity](https://github.com/Team-Sass/Singularity)
 
 # Javascript
-* Lodash
-* 
+* [Lo-Dash](http://lodash.com/)
+* [ES5 Shim](https://github.com/kriskowal/es5-shim)
+* [Sugar.js](http://sugarjs.com/)
