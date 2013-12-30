@@ -20,5 +20,10 @@
 * [ES5 Shim](https://github.com/kriskowal/es5-shim)
 * [Sugar.js](http://sugarjs.com/)
 
+## CSS Animation and effects
+* [Effeckt.css](http://h5bp.github.io/Effeckt.css/dist/)
+* [https://github.com/jackilyn/animate.scss](https://github.com/jackilyn/animate.scss)
+* [http://tympanus.net/Development/CreativeButtons/](http://tympanus.net/Development/CreativeButtons/)
+
 ## Alternative Styling
 * [Grid Forms · Data entry made beautiful](http://kumailht.com/gridforms/)
