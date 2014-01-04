@@ -16,9 +16,10 @@
 * [Singularity](https://github.com/Team-Sass/Singularity)
 
 ## Javascript
-* [Lo-Dash](http://lodash.com/)
-* [ES5 Shim](https://github.com/kriskowal/es5-shim)
-* [Sugar.js](http://sugarjs.com/)
+* [Lo-Dash](http://lodash.com/) - A utility library delivering consistency, [customization](http://lodash.com/custom-builds), [performance](http://lodash.com/benchmarks), & [extras](http://lodash.com/#features)
+* [ES5 Shim](https://github.com/kriskowal/es5-shim) - ECMAScript 5 compatibility shims for legacy JavaScript engines
+* [Sugar.js](http://sugarjs.com/) - Sugar is a Javascript library that extends native objects with helpful methods.
+* [Verge](https://github.com/ryanve/verge) - Get viewport dimensions, detect elements in the viewport 
 
 ## CSS Animation and effects
 * [Effeckt.css](http://h5bp.github.io/Effeckt.css/dist/)
